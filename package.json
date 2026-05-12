@@ -13,8 +13,6 @@
   "type": "commonjs",
   "dependencies": {
     "@koa/router": "^15.5.0",
-    "graphql": "^16.14.0",
-    "graphql-yoga": "^5.21.0",
     "koa": "^3.2.0",
     "koa-bodyparser": "^4.4.1"
   },
